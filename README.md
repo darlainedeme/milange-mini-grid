@@ -8,16 +8,17 @@ This is a non-commercial research demonstration. The [public GitHub Pages versio
 2. Press **M** and choose **Solar plant**. Press **V** to see the proposed installation from above. Press **B** twice to compare the shrubland and the fenced installation from the same position.
 3. Press **V** to return to the ground. Click the power house or a module. Select **Visit equipment room**. Walk out through the open door or use the map.
 4. Visit **Feeder 2 end** and inspect the terminal pole. Its design voltage is 0.940 per unit. Press **P** to visit the paved main road. Press **V** for a view of the dirt turnoff and the verge. Compare the business corner in both states.
-5. Visit the river and press **R** to compare the dry and wet seasons. The season changes independently of the investment scenario.
+5. Press **M** and choose **Visit shops & workshops** to jump to any of the 24 activities. Compare the retail shop in both views, then visit the hammer mill or the welding workshop during the day. Press **T** to see how the scene quiets down at dusk.
+6. Visit the river and press **R** to compare the dry and wet seasons. The season changes independently of the investment scenario.
 
 ## Controls
 
 | Action | Control |
 | --- | --- |
-| Walk | W, A, S, D or up and down arrows |
+| Walk or fly in Overview | W, A, S, D or up and down arrows |
 | Look | Drag with the mouse or use left and right arrows |
-| Move faster | Hold Shift |
-| Jump | Click the local map or use M for the full map and 11 stops |
+| Boost either speed | Hold Shift |
+| Jump | Click the local map or use M for the full map, 11 stops and 24 business activities |
 | Inspect | Click an object or aim the centre dot and press E |
 | Show the proposal or the baseline | B |
 | Day or dusk | T |
@@ -25,6 +26,8 @@ This is a non-commercial research demonstration. The [public GitHub Pages versio
 | Overhead or eye-level view | V |
 | Return to homestead | H |
 | Close a panel | Escape |
+
+Walking speed is 5 m/s, or 13 m/s with Shift. In Overview, flight speed is 22 m/s, or 55 m/s with Shift.
 
 The app starts in the existing, unserved village. Selecting a stop unique to the proposal automatically shows the after state. Switching back at the same stop preserves location and heading. The map uses the supplied Sentinel imagery. Its scale bar uses projected metres.
 
@@ -35,7 +38,7 @@ The app starts in the existing, unserved village. Selecting a stop unique to the
 - The 529 pole locations include 264 intermediates placed by rule in the export. The scene moves 466 road-centre locations to the verge, including 172 on the main route. The 63 other poles keep their positions. The overhead spans and service cables follow the displayed poles. Length, voltage and cost labels retain the model values. Four low-voltage feeders carry the proposed supply to 184 buildings, including both schools and the inferred shop. The 320 meters can share outdoor boxes. The probabilities and connections represent a planning scenario.
 - The 10 m satellite images and 30 m source elevation model support landscape reconstruction. The study boundary is a hull. 550 building heights use a 3 m default. Wealth is an area-based proxy. The wall and roof materials, colours, interiors, building functions, minor paths, road surfaces, crops, plant species, water appearance, people, vehicles, clothing and activity are interpretations.
 - The 63.02 kWp plant, usable 76.2 kWh battery and 7.2 kW generator are design outputs. The layout of 115 modules in north-facing rows, mounting hardware, access, power house, switches, meter placement, generator bay and equipment layout are illustrations. This is not a construction drawing. The feeder origin has been retained 4.5 m east of the plot centre. The fence follows the supplied polygon. The materials table lists a longer fence estimate.
-- Proposed businesses are shown only after installation. Several share one building. Machines are offset from their host for visibility. Daily activity, lighting and water effects are illustrative. Walking and collision are approximate, especially when changing state inside the future plot.
+- Proposed businesses are shown only after installation. Several share one building. Machines are offset from their host for visibility. The existing shop has vendors and customers in both views. All 23 proposals have daytime crews in After. Workers, tasks, goods, crowd sizes and the quieter evening are illustrative and provide no estimate of jobs or customer demand. Lighting and water effects are illustrative. Walking and collision are approximate, especially when changing state inside the future plot.
 - Open **Study data**, **Assumptions** and **Credits** for the complete in-app notes. Monetary amounts follow the supplied table in USD and MZN.
 
 ## Visual reference and software
