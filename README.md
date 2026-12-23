@@ -2,9 +2,15 @@
 
 This is a non-commercial research demonstration. The [public GitHub Pages version](https://darlainedeme.github.io/milange-mini-grid/) includes the village map and planning data. The local copy, **Milange.html**, runs offline in Edge or Chrome with WebGL2 enabled.
 
+## Explore the transformers
+
+The walkthrough starts at the roadside location of T1 with **Design kept (low voltage only)** selected. Choose **MV transformers** on the right to open the alternative and its map. Select T1 through T9 for the pole transformers or S for the 50 kVA step-up beside the power house. Click a rating to inspect the equipment. The design switch keeps the camera in place for comparison.
+
+The [separate comparison page](https://darlainedeme.github.io/milange-mini-grid/index_mv.html) is also available.
+
 ## A short visit
 
-1. Start outside the three-building homestead in October. Press **T** for dusk. Press **B** and look for the incoming service wire, meter box, interior lights and pool of light on the yard. An unconnected home receives none of these additions.
+1. Choose **Design kept (low voltage only)**. Press **H** to visit the homestead, **B** to see Before and **T** for dusk. Press **B** again and look for the incoming service wire, meter box, interior lights and pool of light on the yard. An unconnected home receives none of these additions.
 2. Press **M** and choose **Solar plant**. Press **V** to see the proposed installation from above. Press **B** twice to compare the shrubland and the fenced installation from the same position.
 3. Press **V** to return to the ground. Click the power house or a module. Select **Visit equipment room**. Walk out through the open door or use the map.
 4. Visit **Feeder 2 end** and inspect the terminal pole. Its design voltage is 0.940 per unit. Press **P** to visit the paved main road. Press **V** for a view of the dirt turnoff and the verge. Compare the business corner in both states.
@@ -29,7 +35,7 @@ This is a non-commercial research demonstration. The [public GitHub Pages versio
 
 Walking speed is 5 m/s, or 13 m/s with Shift. In Overview, flight speed is 22 m/s, or 55 m/s with Shift.
 
-The app starts in the existing, unserved village. Selecting a stop unique to the proposal automatically shows the after state. Switching back at the same stop preserves location and heading. The map uses the supplied Sentinel imagery. Its scale bar uses projected metres.
+Choose **Before** to see the village without the proposed grid. Selecting a stop unique to the proposal automatically shows the after state. Switching back at the same stop preserves location and heading. The map uses the supplied Sentinel imagery. Its scale bar uses projected metres.
 
 ## Reading the scene
 
